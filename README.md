@@ -33,6 +33,10 @@ I write code with Claude Code and Codex. My job is to design, review, test and d
 
 <img src="assets/vcos-home.jpg" alt="vcos.fr home page" width="720">
 
+<img src="assets/vcos-journey.gif" alt="Walkthrough of the public vcos.fr journey: goal, illustrative example, four steps, approval, result" width="720">
+
+*Public journey on vcos.fr. The demo card is labelled as an illustrative example: its figures are not measured client results.*
+
 - **Problem.** Business owners want AI agents to do real work, without giving them unchecked access to their inbox or CRM.
 - **My role.** Product and journey design, architecture, role and plan model, AI-assisted development, access security, deployment, beta.
 - **What I built.** A multi-client web app: a goal becomes a mission split across specialised agents; external emails, CRM updates and publications wait in an approval center; every run leaves a trace. Each client uses their own AI provider key, with no fallback to an admin key.
@@ -70,7 +74,8 @@ I write code with Claude Code and Codex. My job is to design, review, test and d
 
 - **Product Builder No-Code, École Cube**, French national qualification RNCP39108, level 6 (bachelor equivalent), July 2026, grade 18.6/20.
 - **Make certifications** (November 2025): Make Basics, Make Foundation, AI Automation Explorer.
-- **Earlier roles.** Founder of a nutrition coaching then AI solutions business (2023 to August 2026); head of a case management team of about 10 people at a training company; customer relations and sales roles.
+- **Founder, Vitality Academy** (2023 to August 2026): nutrition coaching, then design and sale of AI solutions, until the company was deregistered in August 2026. VitalChat, VCOS and AEGIS were built in this context.
+- **Earlier roles.** Customer relations advisor at CRM 67 / BMW France (since January 2024); head of a case management team of about 10 people at MYDEV Formation; sales roles.
 - **Languages.** French (native), English (professional).
 
 ## Contact
