@@ -73,8 +73,8 @@ I write code with Claude Code and Codex. My job is to design, review, test and d
 ## Background and certifications
 
 - **Product Builder No-Code, École Cube**, French national qualification RNCP39108, level 6 (bachelor equivalent), July 2026, grade 18.6/20.
-- **Anthropic certifications** (November 2026, Claude Academy): Claude 101, Claude Code 101, Claude Code in Action, Introduction to Model Context Protocol, Building effective human-agent teams (beta).
-- **Make certifications** (November 2025): Make Basics, Make Foundation, AI Automation Explorer.
+- **Anthropic certifications** (November 2026, Claude Academy): Claude 101, Claude Code 101, Claude Code in Action, Introduction to Model Context Protocol, Model Context Protocol: Advanced topics, Building effective human-agent teams (beta).
+- **Make certifications** (November 2025, verifiable on Credly): Make Basics, Make Foundation, AI Automation Explorer.
 - **Founder, Vitality Academy** (2023 to August 2026): nutrition coaching, then design and sale of AI solutions, until the company was deregistered in August 2026. VitalChat, VCOS and AEGIS were built in this context.
 - **Earlier roles.** Customer relations advisor at CRM 67 / BMW France (since January 2024); head of a case management team of about 10 people at MYDEV Formation; sales roles.
 - **Languages.** French (native), English (professional).
